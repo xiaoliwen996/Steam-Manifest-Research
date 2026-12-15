@@ -55,3 +55,10 @@
 ## 结论
 
 目前最稳妥的说法不是“ManifestHub3 是 ManifestHub2 的新版”，而是：**它们是不同 owner、不同组织路线下的 Steam Manifest 相关仓库；部分项目可能继承或保存了原始 ManifestHub 数据，但不能仅凭名称和 README 认定存在严格的版本升级关系。**
+
+## 5. 已确认的 ManifestHub3 Fork
+
+[Steam-lua/ManifestHub](https://github.com/Steam-lua/ManifestHub) 的 GitHub 仓库页面明确标记为 Fork 自 [steamtools-games/ManifestHub3](https://github.com/steamtools-games/ManifestHub3)。因此它应归入 ManifestHub3 的 Fork 网络，而不是另一个完全独立的 ManifestHub 数据源。其后续是否有独立提交、是否长期同步，仍需观察提交历史。
+
+另一个需要谨慎处理的线索：trionine/ManifestHub 的 README 提及 `SSMGAlt/ManifestHub2`，但本次通过 GitHub 仓库查询未能确认该路径存在；它不应与已确认存在的 `SSMG64/ManifestHub2` 混为一谈。当前目录只收录已确认存在的 SSMG64 路径，并将 SSMGAlt 记为未验证引用。
+
