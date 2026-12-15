@@ -61,3 +61,11 @@
 ## 重要限制
 
 本索引不保存、不分发任何 Depot 解密密钥、访问令牌、Lua 解锁脚本或游戏内容。项目页面中出现这些文件类型，仅用于识别项目用途与数据组织方式；本仓库不提供获取或使用它们的操作说明。
+
+## 7. Steam-lua/ManifestHub（ManifestHub3 的 Fork）
+
+- 仓库：[Steam-lua/ManifestHub](https://github.com/Steam-lua/ManifestHub)
+- 默认分支：`main`
+- GitHub 仓库页面标记其 Fork 自 [steamtools-games/ManifestHub3](https://github.com/steamtools-games/ManifestHub3)。
+- 观察结论：这是确认存在的 ManifestHub3 Fork，值得作为分支/镜像关系观察对象；不能仅凭 Fork 关系推断其独立维护程度或数据更新频率。
+
